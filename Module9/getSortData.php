@@ -80,7 +80,7 @@ function sortLink($column, $title, $sort, $order, $page) {
 
 <div class="dashboard-header">
     <div>
-        <h1>CMPS 361 - Module 8</h1>
+        <h1>CMPS 361 - Module 9</h1>
         <p>Welcome, <?= htmlspecialchars($_SESSION["username"]) ?>!</p>
     </div>
 
