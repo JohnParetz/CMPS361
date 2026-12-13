@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC Assist - Computer Support</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Website Header -->
+    <header class="main-header">
+        <h1>PC Assist</h1>
+        <p>Your computer troubleshooting assistant</p>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <section class="welcome-section">
+            <h2>Welcome to PC Assist</h2>
+
+            <p>
+                PC Assist helps users find answers to common computer
+                problems, learn about hardware, and improve their
+                computer's performance.
+            </p>
+
+            <p>
+                Our virtual assistant will automatically appear
+                to help you with your technical questions.
+            </p>
+            
+            <!-- Support Categories -->
+        <h2>Support Categories</h2>
+
+    <section class="category-container">
+
+    <button type="button" class="category-card"
+            data-category="Hardware">
+        <h3>Hardware</h3>
+        <p>Learn about computer components and their functions.</p>
+        <span>View Questions →</span>
+    </button>
+
+    <button type="button" class="category-card"
+            data-category="Performance">
+        <h3>Performance</h3>
+        <p>Improve your computer's speed and performance.</p>
+        <span>View Questions →</span>
+    </button>
+
+    <button type="button" class="category-card"
+            data-category="Temperature">
+        <h3>Temperature</h3>
+        <p>Understand temperatures, cooling, and airflow.</p>
+        <span>View Questions →</span>
+    </button>
+
+    <button type="button" class="category-card"
+            data-category="Maintenance">
+        <h3>Maintenance</h3>
+        <p>Keep your computer clean and running properly.</p>
+        <span>View Questions →</span>
+    </button>
+
+    <button type="button" class="category-card"
+            data-category="Troubleshooting">
+        <h3>Troubleshooting</h3>
+        <p>Find solutions to common computer problems.</p>
+        <span>View Questions →</span>
+    </button>
+
+    <button type="button" class="category-card"
+            data-category="Gaming">
+        <h3>Gaming</h3>
+        <p>Learn about gaming performance and settings.</p>
+        <span>View Questions →</span>
+    </button>
+
+    <button type="button" class="category-card"
+            data-category="Networking">
+        <h3>Networking</h3>
+        <p>Understand internet connections and networking.</p>
+        <span>View Questions →</span>
+    </button>
+
+    <button type="button" class="category-card"
+            data-category="Security">
+        <h3>Security</h3>
+        <p>Learn how to protect your computer and data.</p>
+        <span>View Questions →</span>
+    </button>
+
+</section>
+
+    </main>
+
+    <footer class="main-footer">
+        PC Assist | Knowledge-Based Chatbot | CMPS361
+    </footer>
+
+    <!-- Chat Launcher -->
+    <button id="chat-launcher" type="button" hidden
+            aria-controls="chat-panel" aria-expanded="false">
+        Chat with PC Assist
+    </button>
+
+    <!-- Floating Chatbot -->
+    <section id="chat-panel" hidden aria-label="Chat assistant">
+
+        <header class="chat-header">
+
+            <div>
+                <h2>PC Assist</h2>
+                <span class="status">● Online</span>
+            </div>
+
+            <div class="chat-controls">
+                <button id="clear-button" type="button">
+                    Clear
+                </button>
+
+                <button id="chat-close" type="button"
+                        aria-label="Close chat">
+                    ×
+                </button>
+            </div>
+
+        </header>
+
+        <!-- Conversation Window -->
+        <div id="chat-window" aria-live="polite">
+
+            <div class="bot-message">
+                Welcome to PC Assist! I can help you with
+                computer hardware, performance, temperatures,
+                and common PC problems. How can I help you?
+            </div>
+
+        </div>
+
+        <!-- Suggested Questions -->
+        <section class="suggestions">
+
+            <h3 id="questions-title">Suggested Questions</h3>
+
+            <div class="suggestion-buttons">
+
+                <button type="button" class="suggestion">
+                    Why is my PC slow?
+                </button>
+
+                <button type="button" class="suggestion">
+                    Why is my PC overheating?
+                </button>
+
+                <button type="button" class="suggestion">
+                    What is RAM?
+                </button>
+
+                <button type="button" class="suggestion">
+                    What is undervolting?
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Chat Input -->
+        <form id="chat-form">
+
+            <input type="text" id="user-input"
+                   placeholder="Ask a question..."
+                   aria-label="Your question"
+                   maxlength="255"
+                   autocomplete="off"
+                   required>
+
+            <button type="submit" id="send-button">
+                Send
+            </button>
+
+        </form>
+
+    </section>
+
+    <script src="script.js" defer></script>
+    <script src="popup.js" defer></script>
+    <script src="categories.js" defer></script>
+
+</body>
+</html>
