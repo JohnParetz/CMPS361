@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC Assist - Troubleshooting Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="chat-container">
+
+        <header class="chat-header">
+            <div>
+                <h1>PC Assist</h1>
+                <p>Your computer troubleshooting assistant</p>
+                <span class="status">● Online</span>
+            </div>
+
+            <button id="clear-button" type="button">
+                Clear Chat
+            </button>
+        </header>
+
+        <!-- Conversation window -->
+        <div id="chat-window" aria-live="polite">
+            <div class="bot-message">
+                Welcome to PC Assist! I can help you with
+                computer hardware, performance, temperatures,
+                and common PC problems. How can I help you?
+            </div>
+        </div>
+
+        <!-- Suggested questions -->
+        <section class="suggestions">
+            <h3>Suggested Questions</h3>
+
+            <div class="suggestion-buttons">
+                <button type="button" class="suggestion">
+                    Why is my PC slow?
+                </button>
+
+                <button type="button" class="suggestion">
+                    Why is my PC overheating?
+                </button>
+
+                <button type="button" class="suggestion">
+                    What is RAM?
+                </button>
+
+                <button type="button" class="suggestion">
+                    What is undervolting?
+                </button>
+            </div>
+        </section>
+
+        <!-- User input -->
+        <form id="chat-form">
+            <input
+                type="text"
+                id="user-input"
+                placeholder="Ask me a computer question..."
+                aria-label="Your question"
+                maxlength="255"
+                autocomplete="off"
+                required
+            >
+
+            <button type="submit" id="send-button">
+                Send
+            </button>
+        </form>
+
+        <footer>
+            PC Assist | Knowledge-Based Chatbot | CMPS361
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
