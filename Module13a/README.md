@@ -146,15 +146,17 @@ the matching answer in JSON format.
 
 ## Application Screenshots
 
-![Chatbot Interface](screenthots/ChatbotInterface.png)
+### Chatbot Interface
+
+![Chatbot Interface](screenshots/ChatbotInterface.png)
 
 ### Chatbot Conversation
 
-![Chatbot Conversation](screenthots/ChatbotConversation.png)
+![Chatbot Conversation](screenshots/ChatbotConversation.png)
 
 ### PostgreSQL Database
 
-![PostgreSQL Database](screenthots/ChatbotDatabase.png)
+![PostgreSQL Database](screenshots/ChatbotDatabase.png)
 
 ## Challenges and Solutions
 
